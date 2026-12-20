@@ -18,8 +18,8 @@ repositories {
 
 dependencies {
     paperweight.paperDevBundle("26.2.build.+")
-    shadow("dev.jorel:commandapi-kotlin-paper:11.0.0")
-    shadow("dev.jorel:commandapi-paper-shade:11.0.0")
+    shadow("dev.jorel:commandapi-paper-shade:12.1.0")
+    shadow("dev.jorel:commandapi-kotlin-paper:12.1.0")
     shadow(kotlin("stdlib"))
 }
 
